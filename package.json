@@ -1,0 +1,48 @@
+{
+  "name": "reroute",
+  "version": "0.1.0",
+  "description": "Run Claude Code at DeepSeek prices — smart routing, no daily limits, 85% cheaper than Claude direct.",
+  "license": "MIT",
+  "author": "Andrejs Morozov",
+  "type": "module",
+  "bin": {
+    "reroute": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "open": "^10.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsup": "^8.0.1",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.0"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "ai",
+    "llm",
+    "proxy",
+    "cli"
+  ],
+  "homepage": "https://reroute.g-a-l-a-c-t-i-c.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/g-a-l-a-c-t-i-c/reroute-cli.git"
+  }
+}
